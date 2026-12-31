@@ -81,7 +81,7 @@
       "last_status": "异常"
     },
     "api.nki.pw": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_status": "异常"
     },
     "api.qishui.com": {
@@ -89,8 +89,8 @@
       "last_status": "异常"
     },
     "api.vkeys.cn": {
-      "consecutive_failures": 0,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_status": "异常"
     },
     "api.vsaa.cn": {
       "consecutive_failures": 0,
@@ -125,8 +125,8 @@
       "last_status": "可用"
     },
     "api.yutangxiaowu.cn": {
-      "consecutive_failures": 0,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_status": "异常"
     },
     "app.c.nf.migu.cn": {
       "consecutive_failures": 0,
@@ -142,7 +142,7 @@
     },
     "cyapi.top": {
       "consecutive_failures": 0,
-      "last_status": "异常"
+      "last_status": "可用"
     },
     "dl.stream.qqmusic.qq.com": {
       "consecutive_failures": 0,
@@ -169,8 +169,8 @@
       "last_status": "异常"
     },
     "lxmusicapi.onrender.com": {
-      "consecutive_failures": 2,
-      "last_status": "失效"
+      "consecutive_failures": 0,
+      "last_status": "异常"
     },
     "m-api.ceseet.me": {
       "consecutive_failures": 0,
@@ -209,8 +209,8 @@
       "last_status": "异常"
     },
     "music.lzmhhh.com": {
-      "consecutive_failures": 2,
-      "last_status": "失效"
+      "consecutive_failures": 0,
+      "last_status": "可用"
     },
     "music.migu.cn": {
       "consecutive_failures": 0,
@@ -221,7 +221,7 @@
       "last_status": "可用"
     },
     "musicapi.haitangw.net": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_status": "异常"
     },
     "musicserver.haitangw.cc": {
@@ -257,8 +257,8 @@
       "last_status": "可用"
     },
     "source.shiqianjiang.cn": {
-      "consecutive_failures": 1,
-      "last_status": "异常"
+      "consecutive_failures": 0,
+      "last_status": "可用"
     },
     "t.me": {
       "consecutive_failures": 0,
@@ -321,7 +321,7 @@
     "grass": "异常",
     "helloworld": "可用",
     "huanyin": "可用",
-    "huibq": "失效",
+    "huibq": "异常",
     "hyw": "可用",
     "ikun": "失效",
     "jiexiang": "可用",
@@ -333,5 +333,5 @@
     "xinghai": "可用",
     "xinglan": "可用"
   },
-  "updated_at": "2026-12-30 06:32"
+  "updated_at": "2027-01-01 06:26"
 }
